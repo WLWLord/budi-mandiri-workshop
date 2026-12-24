@@ -1,0 +1,1 @@
+{"crons":[{"path":"/api/reminder-dryrun","schedule":"0 1 * * *"}]}

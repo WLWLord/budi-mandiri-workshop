@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.vercel/
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/build/
+frontend/.packages
+frontend/.idea/
+.DS_Store
+*.log
+bin/

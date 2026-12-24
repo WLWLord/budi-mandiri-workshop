@@ -1,0 +1,117 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo \"Flutter dependencies are installed in build script\"",
+  "buildCommand": "bash scripts/build-web.sh",
+  "outputDirectory": "frontend/build/web",
+  "rewrites": [
+    {
+      "source": "/api/health",
+      "destination": "/api/index?route=health"
+    },
+    {
+      "source": "/api/login",
+      "destination": "/api/index?route=login"
+    },
+    {
+      "source": "/api/logout",
+      "destination": "/api/index?route=logout"
+    },
+    {
+      "source": "/api/me",
+      "destination": "/api/index?route=me"
+    },
+    {
+      "source": "/api/dashboard",
+      "destination": "/api/index?route=dashboard"
+    },
+    {
+      "source": "/api/catalog",
+      "destination": "/api/index?route=catalog"
+    },
+    {
+      "source": "/api/sales",
+      "destination": "/api/index?route=sales"
+    },
+    {
+      "source": "/api/customers",
+      "destination": "/api/index?route=customers"
+    },
+    {
+      "source": "/api/technicians",
+      "destination": "/api/index?route=technicians"
+    },
+    {
+      "source": "/api/po",
+      "destination": "/api/index?route=po"
+    },
+    {
+      "source": "/api/suppliers",
+      "destination": "/api/index?route=suppliers"
+    },
+    {
+      "source": "/api/receipts",
+      "destination": "/api/index?route=receipts"
+    },
+    {
+      "source": "/api/returns",
+      "destination": "/api/index?route=returns"
+    },
+    {
+      "source": "/api/reminders",
+      "destination": "/api/index?route=reminders"
+    },
+    {
+      "source": "/api/reminder-dryrun",
+      "destination": "/api/index?route=reminder-dryrun"
+    },
+    {
+      "source": "/api/reports",
+      "destination": "/api/index?route=reports"
+    },
+    {
+      "source": "/api/payables",
+      "destination": "/api/index?route=payables"
+    },
+    {
+      "source": "/api/performance",
+      "destination": "/api/index?route=performance"
+    },
+    {
+      "source": "/api/spk",
+      "destination": "/api/index?route=spk"
+    },
+    {
+      "source": "/api/report-print",
+      "destination": "/api/index?route=report-print"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ]
+}
