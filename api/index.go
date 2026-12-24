@@ -2,12 +2,11 @@
 package handler
 
 import (
- "net/http"
- "bm-workshop/internal/app"
+	"net/http"
+
+	"bm-workshop/pkg/webapp"
 )
 
-func Handler(w http.ResponseWriter,r *http.Request) {
- a,err:=app.Default()
- if err!=nil {http.Error(w,"Database configuration unavailable",http.StatusServiceUnavailable);return}
- a.ServeHTTP(w,r)
+func Handler(w http.ResponseWriter, r *http.Request) {
+	webapp.Handler(w, r)
 }
