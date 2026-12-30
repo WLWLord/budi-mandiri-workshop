@@ -139,10 +139,6 @@ Hobby ditujukan untuk personal/nonkomersial; gunakan hanya demo akademik dengan 
 - Respons API tanpa login 401, akses cabang salah 403; password tidak dikirim ke Flutter atau repository.
 - Lulus GitHub Actions, cek log deployment, baru gunakan link staging untuk presentasi.
 
-## 6. Migrasi ke AWS
-
-Flutter build dapat dilayani Nginx, `cmd/server` atau adapter Go REST berjalan native systemd di EC2, skema SQL diimpor ke RDS PostgreSQL private; konfigurasi storage adapter Vercel Blob nantinya dapat diganti menjadi Amazon S3 dan scheduler menjadi cron di EC2. Tetap Modular Monolith; tidak perlu microservices.
-
 ## Status verifikasi paket ini
 
 File JSON, YAML, shell syntax, dan pemeriksaan struktur kurung source telah divalidasi statis. Lingkungan pembuat paket tidak memiliki Go compiler, Flutter SDK, atau server PostgreSQL. Oleh karena itu compile, test runtime, render UI, integrasi database, provisioning GitHub/Neon, dan deploy Vercel **belum dilakukan**. Jalankan CI dan uji staging sebelum menganggap aplikasi berhasil berjalan.
