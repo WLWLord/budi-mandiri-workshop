@@ -138,7 +138,3 @@ Hobby ditujukan untuk personal/nonkomersial; gunakan hanya demo akademik dengan 
 - Reminder mengabaikan transaksi lama jika plat yang sama memiliki ganti oli lebih baru di cabang lain; data yang belum opt-in tidak dimasukkan ke simulasi pengiriman.
 - Respons API tanpa login 401, akses cabang salah 403; password tidak dikirim ke Flutter atau repository.
 - Lulus GitHub Actions, cek log deployment, baru gunakan link staging untuk presentasi.
-
-## Status verifikasi paket ini
-
-File JSON, YAML, shell syntax, dan pemeriksaan struktur kurung source telah divalidasi statis. Lingkungan pembuat paket tidak memiliki Go compiler, Flutter SDK, atau server PostgreSQL. Oleh karena itu compile, test runtime, render UI, integrasi database, provisioning GitHub/Neon, dan deploy Vercel **belum dilakukan**. Jalankan CI dan uji staging sebelum menganggap aplikasi berhasil berjalan.
